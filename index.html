@@ -27,6 +27,14 @@
       border: 1px solid #adb8a8;
       background: #fffef9;
     }
+    html { scroll-padding-top: 4rem; }
+    .section-menu { position: sticky; top: 0; z-index: 20; margin: 2rem 0 0; border: 0; border-bottom: 1px solid #426b52; background: #203d31; }
+    .section-menu div { display: flex; align-items: center; gap: 1.5rem; padding: 0 clamp(1.25rem, 3vw, 2rem); overflow-x: auto; scrollbar-width: thin; }
+    .section-menu a { flex: none; padding: .8rem 0; color: #fffef9; font: 600 14px/1.5 Arial, Helvetica, sans-serif; text-decoration: none; white-space: nowrap; }
+    .section-menu a:hover, .section-menu a:focus-visible { text-decoration: underline; text-underline-offset: .22em; }
+    .section-menu a:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+    .section-menu + .intro { margin-top: 1.5rem; }
+    @media print { .section-menu { display: none; } }
     nav, section { border-top: 1px solid #adb8a8; margin-top: 2.5rem; }
     h2 { font-size: 1.3rem; margin: 1.25rem 0 .65rem; }
     table { width: 100%; border-collapse: collapse; }
@@ -47,7 +55,8 @@
     .book-cover { display: block; box-sizing: border-box; padding: .75rem; border: 1px solid #adb8a8; background: #fffef9; width: min(100%, 16rem); height: auto; margin: 1.5rem auto 0; }
     @media (min-width: 52rem) {
       .intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(14rem, 27%); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
-      .intro-copy h1 { text-box: trim-start cap alphabetic; }
+      .book-heading h1 { text-box: trim-start cap alphabetic; }
+      .intro-copy h2:first-child { margin-top: 0; }
       .book-cover { width: 100%; margin: 0; }
     }
   </style>
@@ -64,11 +73,23 @@
   <div role="navigation" aria-label="Book and microsites" class="book-menu book-menu-top"><a href="index.html" aria-current="page">Inside the Union</a> <a href="ireland-1822.html">1822 accounts</a> <a href="ireland-1901.html">1901 accounts</a> <a href="ireland-fiscal-state.html">Fiscal state</a> <a href="irish-occupations.html">Occupations</a> <a href="irish-patents.html">Patents</a> <a href="poteenomics.html">Poteenomics</a></div>
 <main>
     <div class="provisional-note" style="border-left:3px solid #416650;padding:16px 20px;background:#eef3ef;margin:0 0 26px;font:14px/1.65 Arial,Helvetica,sans-serif"><p style="margin:0"><strong>Work in progress.</strong> This page shares early results from research for: Christopher L. Colvin and Eoin McLaughlin, <em>Inside the Union: Institutions and Irish Development in the World's First Industrial Economy, 1801–1901</em> (Cambridge University Press, 2027). All estimates, assumptions and interpretations are subject to revision. We welcome comments and corrections.</p></div>
+    <header class="book-heading">
+      <h1>Inside the Union</h1>
+      <p class="subtitle">Institutions and Irish Development in the World's First Industrial Economy, <span class="date-range">1801&ndash;1901</span></p>
+      <p class="byline"><a href="#chris-colvin">Christopher L. Colvin</a> and <a href="#eoin-mclaughlin">Eoin McLaughlin</a></p>
+      <p>What did sharing a state and a market with Britain mean for Ireland’s economic development?</p>
+    </header>
+    <nav class="section-menu" aria-label="Page sections">
+      <div>
+        <a href="#summary">01 · Summary</a>
+        <a href="#resources">02 · Work in progress</a>
+        <a href="#seminars">03 · Speaking tour</a>
+        <a href="#authors">04 · About the authors</a>
+      </div>
+    </nav>
     <div class="intro">
       <div class="intro-copy">
-    <h1>Inside the Union</h1>
-    <p class="subtitle">Institutions and Irish Development in the World's First Industrial Economy, <span class="date-range">1801&ndash;1901</span></p>
-    <p class="byline"><a href="#chris-colvin">Christopher L. Colvin</a> and <a href="#eoin-mclaughlin">Eoin McLaughlin</a></p>
+    <h2 id="summary">Summary</h2>
     <p>How did the institutions of the United Kingdom shape Ireland’s economic development after 1801? Drawing on Irish economic historiography and cliometric evidence, we examine why living standards rose while industrial growth remained concentrated around Belfast.</p>
     <p>The timing of Union mattered as much as its terms. Ireland entered with limited political influence and faced competition from established British manufacturers. British demand encouraged agricultural exports across much of Ireland and linen production in the north-east. Investment reinforced these regional specialisations, making development path dependent.</p>
     <p>The Great Famine transformed Ireland’s population, yet much of the institutional order survived. Emigration and the shift from tillage to livestock subsequently raised incomes per head. Franchise expansion and political organisation helped Irish tenants and their representatives at Westminster secure land reform. By the time Irish incomes began to converge on British levels, Britain’s industrial lead was narrowing.</p>
